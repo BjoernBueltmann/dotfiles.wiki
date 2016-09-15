@@ -31,6 +31,7 @@ The software which is getting installed is listed below:
 * midnight-commander - A classical file-manager with the look-and-feel of the original Norton Commander
 * vim - An improved version of the standard vi-editor 
 * neovim - The one and only editor, people will use in the future
++ node - A runtime environment for node.js 
 
 ## Office Tools
 * Microsoft Office - Nice try being an office solution
